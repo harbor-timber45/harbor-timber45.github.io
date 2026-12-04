@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>尼泊尔妓院_尼泊尔妓院深度调查影像_尼泊尔妓院社会纪录频道</title>
+<meta name="description" content="尼泊尔妓院主题社会纪录影像官方发布平台，以原创高清纪录片呈现尼泊尔妓院背后的真实故事与人文观察，深耕社会纪录垂直领域，打造值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1f'/%3E%3Cpath d='M18 44 L32 16 L46 44 Z' fill='none' stroke='%23e8452c' stroke-width='4'/%3E%3Ccircle cx='32' cy='36' r='3' fill='%23e8452c'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#141416;
+    --ink-2:#2a2a2f;
+    --paper:#f4f2ee;
+    --paper-2:#ffffff;
+    --line:#d9d5cd;
+    --accent:#e8452c;
+    --accent-dark:#b82f1c;
+    --muted:#6b675f;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Georgia","Songti SC","Noto Serif SC","PingFang SC",serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sans{font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;}
+
+  /* ===== sticky stack ===== */
+  .stick-top{position:sticky;top:0;z-index:60;}
+  .notice{
+    background:var(--ink);
+    color:#f4f2ee;
+    font-size:.82rem;
+    letter-spacing:.02em;
+    padding:.55rem 0;
+  }
+  .notice .wrap{display:flex;gap:.9rem;align-items:center;flex-wrap:wrap;}
+  .notice .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:0 0 auto;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .notice a{border-bottom:1px solid rgba(244,242,238,.4);}
+  .notice a:hover{color:#fff;border-color:#fff;}
+
+  header.site{
+    background:rgba(244,242,238,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;}
+  .brand{display:flex;align-items:center;gap:.6rem;flex:0 0 auto;}
+  .brand .logo{
+    width:38px;height:38px;border-radius:10px;background:var(--ink);
+    display:grid;place-items:center;color:var(--accent);font-weight:700;font-size:1.05rem;
+    font-family:"Helvetica Neue",sans-serif;
+  }
+  .brand b{font-size:1.06rem;letter-spacing:.06em;}
+  .brand small{display:block;font-size:.62rem;letter-spacing:.28em;color:var(--muted);font-family:"Helvetica Neue",sans-serif;}
+  nav.main{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+  nav.main a{
+    font-family:"Helvetica Neue","PingFang SC",sans-serif;
+    font-size:.87rem;padding:.4rem .68rem;border-radius:999px;color:var(--ink-2);
+    transition:.2s;
+  }
+  nav.main a:hover{background:#e6e2da;color:var(--ink);}
+  .search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .8rem;background:#fff;}
+  .search-box input{border:none;outline:none;font-size:.84rem;width:130px;background:transparent;font-family:"Helvetica Neue","PingFang SC",sans-serif;}
+  .search-box button{background:var(--ink);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.78rem;}
+  .search-box button:hover{background:var(--accent);}
+  .burger{display:none;margin-left:auto;border:1px solid var(--line);border-radius:8px;padding:.3rem .6rem;font-size:1.1rem;}
+
+  /* ===== hero ===== */
+  .hero{padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:2.6rem;align-items:center;}
+  .kicker{display:inline-flex;align-items:center;gap:.5rem;font-family:"Helvetica Neue",sans-serif;font-size:.74rem;letter-spacing:.22em;color:var(--accent-dark);text-transform:uppercase;margin-bottom:1rem;}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--accent);}
+  h1{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.14;letter-spacing:-.01em;margin-bottom:1.1rem;}
+  h1 em{font-style:normal;color:var(--accent);}
+  .lede{font-size:1.02rem;color:var(--ink-2);max-width:34em;margin-bottom:1.2rem;}
+  .intro-note{font-size:.88rem;color:var(--muted);border-left:2px solid var(--line);padding-left:.9rem;margin-bottom:1.5rem;max-width:36em;}
+  .stats{display:flex;gap:2rem;flex-wrap:wrap;margin-bottom:1.6rem;font-family:"Helvetica Neue",sans-serif;}
+  .stats div b{display:block;font-size:1.5rem;letter-spacing:-.01em;}
+  .stats div span{font-size:.72rem;color:var(--muted);letter-spacing:.1em;}
+  .cta{display:flex;gap:.7rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.66rem 1.3rem;border-radius:999px;font-size:.88rem;
+    font-family:"Helvetica Neue","PingFang SC",sans-serif;
+    transition:.2s;border:1px solid transparent;
+  }
+  .btn-solid{background:var(--ink);color:#fff;}
+  .btn-solid:hover{background:var(--accent);}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink);color:#fff;}
+  .hero-art{position:relative;}
+  .hero-art .frame{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px -22px rgba(20,20,22,.55);}
+  .hero-art .frame img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+  .hero-art .stamp{
+    position:absolute;left:-18px;bottom:22px;background:var(--paper-2);border:1px solid var(--line);
+    padding:.6rem .9rem;border-radius:10px;font-family:"Helvetica Neue",sans-serif;font-size:.7rem;
+    letter-spacing:.16em;color:var(--ink-2);box-shadow:0 10px 24px -14px rgba(0,0,0,.4);
+  }
+
+  /* ===== section common ===== */
+  section.block{padding:3.2rem 0;border-bottom:1px solid var(--line);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.9rem;flex-wrap:wrap;}
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.25;}
+  .sec-head h2 span{color:var(--accent);}
+  .sec-head p{font-size:.86rem;color:var(--muted);max-width:38em;font-family:"Helvetica Neue","PingFang SC",sans-serif;}
+  .sec-tag{font-family:"Helvetica Neue",sans-serif;font-size:.68rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-bottom:.4rem;}
+
+  /* ===== video: 1 big + list ===== */
+  .vid-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem;}
+  .feat{border-radius:var(--radius);overflow:hidden;background:var(--paper-2);border:1px solid var(--line);}
+  .feat .thumb{position:relative;}
+  .feat .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .play{
+    position:absolute;inset:0;display:grid;place-items:center;
+  }
+  .play i{
+    width:60px;height:60px;border-radius:50%;background:rgba(20,20,22,.7);
+    display:grid;place-items:center;color:#fff;font-style:normal;font-size:1.1rem;
+    border:1px solid rgba(255,255,255,.5);transition:.25s;
+  }
+  .feat .thumb:hover .play i{background:var(--accent);transform:scale(1.06);}
+  .feat .body{padding:1.1rem 1.2rem 1.3rem;}
+  .feat h3{font-size:1.18rem;line-height:1.4;margin-bottom:.5rem;}
+  .feat p{font-size:.88rem;color:var(--ink-2);margin-bottom:.8rem;}
+  .meta{display:flex;gap:.9rem;flex-wrap:wrap;font-family:"Helvetica Neue",sans-serif;font-size:.74rem;color:var(--muted);align-items:center;}
+  .tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.7rem;}
+  .tags span{font-family:"Helvetica Neue",sans-serif;font-size:.68rem;border:1px solid var(--line);border-radius:999px;padding:.1rem .55rem;color:var(--muted);background:#fff;}
+  .acts{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap;}
+  .act{
+    font-family:"Helvetica Neue",sans-serif;font-size:.75rem;border:1px solid var(--line);
+    padding:.28rem .7rem;border-radius:999px;color:var(--ink-2);background:#fff;transition:.18s;
+  }
+  .act:hover{border-color:var(--ink);}
+  .act.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .act.saved{background:var(--ink);border-color:var(--ink);color:#fff;}
+
+  .vlist{display:flex;flex-direction:column;gap:.2rem;}
+  .vitem{
+    display:grid;grid-template-columns:auto minmax(0,1fr);gap:.9rem;
+    padding:.95rem .2rem;border-bottom:1px dashed var(--line);
+    transition:.2s;
+  }
+  .vitem:last-child{border-bottom:none;}
+  .vitem:hover{background:rgba(255,255,255,.75);border-radius:10px;padding-left:.7rem;}
+  .vnum{font-family:"Helvetica Neue",sans-serif;font-size:.8rem;color:var(--accent);width:2.2rem;padding-top:.15rem;letter-spacing:.05em;}
+  .vitem h3{font-size:.99rem;line-height:1.45;margin-bottom:.25rem;}
+  .vitem p{font-size:.8rem;color:var(--muted);margin-bottom:.35rem;}
+  .vitem .meta{font-size:.7rem;}
+
+  /* ===== keyword analysis ===== */
+  .analysis{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:2.6rem;}
+  .analysis aside{font-family:"Helvetica Neue","PingFang SC",sans-serif;}
+  .analysis aside .box{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1rem;}
+  .analysis aside h3{font-size:.98rem;margin-bottom:.6rem;letter-spacing:.02em;}
+  .analysis aside ul{list-style:none;font-size:.82rem;color:var(--ink-2);}
+  .analysis aside li{padding:.32rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.6rem;}
+  .analysis aside li:last-child{border-bottom:none;}
+  .analysis aside li b{color:var(--accent-dark);}
+  .analysis .prose h3{font-size:1.1rem;margin:1.5rem 0 .6rem;padding-left:.7rem;border-left:3px solid var(--accent);}
+  .analysis .prose h3:first-child{margin-top:0;}
+  .analysis .prose p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem;}
+
+  /* ===== special topics ===== */
+  .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;}
+  .topic{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.2rem 1.1rem;display:flex;flex-direction:column;transition:.22s;
+  }
+  .topic:hover{transform:translateY(-4px);box-shadow:0 18px 34px -24px rgba(20,20,22,.55);border-color:var(--ink);}
+  .topic .stat{
+    align-self:flex-start;font-family:"Helvetica Neue",sans-serif;font-size:.66rem;letter-spacing:.14em;
+    background:var(--ink);color:#fff;border-radius:999px;padding:.14rem .6rem;margin-bottom:.7rem;
+  }
+  .topic .stat.live{background:var(--accent);}
+  .topic .stat.soft{background:#e6e2da;color:var(--ink-2);}
+  .topic h3{font-size:1.05rem;margin-bottom:.45rem;line-height:1.4;}
+  .topic p{font-size:.83rem;color:var(--muted);margin-bottom:.8rem;}
+  .topic ul{list-style:none;font-size:.82rem;margin-top:auto;}
+  .topic li{padding:.34rem 0;border-top:1px solid #eeebe5;color:var(--ink-2);}
+  .topic li::before{content:"›";color:var(--accent);margin-right:.4rem;}
+
+  /* ===== authors ===== */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem;}
+  .author{
+    display:grid;grid-template-columns:auto minmax(0,1fr);gap:.95rem;
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  }
+  .avatar{
+    width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+    font-family:"Helvetica Neue",sans-serif;font-weight:700;color:#fff;font-size:1.1rem;flex:0 0 auto;
+  }
+  .author h3{font-size:1rem;margin-bottom:.1rem;}
+  .author .field{font-family:"Helvetica Neue",sans-serif;font-size:.72rem;color:var(--accent-dark);margin-bottom:.4rem;letter-spacing:.05em;}
+  .author p{font-size:.81rem;color:var(--muted);margin-bottom:.5rem;}
+  .author .nums{font-family:"Helvetica Neue",sans-serif;font-size:.72rem;color:var(--muted);display:flex;gap:.9rem;}
+  .author .nums b{color:var(--ink);}
+  .author .more{margin-top:.55rem;font-family:"Helvetica Neue",sans-serif;font-size:.74rem;border-bottom:1px solid var(--ink);align-self:flex-start;}
+
+  /* ===== reviews ===== */
+  .reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}
+  .review{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;}
+  .review .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.55rem;}
+  .review .who .avatar{width:34px;height:34px;font-size:.8rem;}
+  .review .who b{font-size:.86rem;}
+  .review .who span{font-family:"Helvetica Neue",sans-serif;font-size:.68rem;color:var(--muted);display:block;}
+  .review p{font-size:.85rem;color:var(--ink-2);}
+  .review .stars{color:var(--accent);font-size:.78rem;letter-spacing:.1em;margin-top:.5rem;}
+
+  /* ===== FAQ ===== */
+  .faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.8rem 1.6rem;}
+  details{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:.85rem 1.05rem;}
+  details[open]{border-color:var(--ink);}
+  summary{font-size:.9rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--accent);font-size:1.1rem;line-height:1;}
+  details[open] summary::after{content:"−";}
+  details p{font-size:.83rem;color:var(--muted);margin-top:.55rem;}
+
+  /* ===== news ===== */
+  .news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}
+  .news article{border-top:2px solid var(--ink);padding-top:.8rem;}
+  .news time{font-family:"Helvetica Neue",sans-serif;font-size:.7rem;color:var(--accent-dark);letter-spacing:.08em;}
+  .news h3{font-size:.96rem;margin:.35rem 0 .3rem;line-height:1.45;}
+  .news p{font-size:.81rem;color:var(--muted);}
+
+  /* ===== contact strip ===== */
+  .contact-strip{
+    background:var(--ink);color:#f4f2ee;border-radius:var(--radius);
+    padding:2rem 2rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.4rem;align-items:center;
+  }
+  .contact-strip h2{font-size:1.4rem;margin-bottom:.4rem;}
+  .contact-strip p{font-size:.85rem;color:#c9c5bc;max-width:40em;}
+  .contact-strip .cta .btn-solid{background:var(--accent);}
+  .contact-strip .cta .btn-solid:hover{background:#fff;color:var(--ink);}
+  .contact-strip .btn-ghost{border-color:#6b675f;color:#f4f2ee;}
+  .contact-strip .btn-ghost:hover{background:#f4f2ee;color:var(--ink);}
+
+  /* ===== footer ===== */
+  footer{padding:2.6rem 0 2rem;font-family:"Helvetica Neue","PingFang SC",sans-serif;}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid var(--line);}
+  .foot-grid h4{font-size:.8rem;letter-spacing:.14em;color:var(--muted);margin-bottom:.7rem;}
+  .foot-grid ul{list-style:none;font-size:.84rem;}
+  .foot-grid li{padding:.22rem 0;color:var(--ink-2);}
+  .foot-grid a:hover{color:var(--accent);}
+  .foot-brand p{font-size:.83rem;color:var(--muted);margin-top:.6rem;max-width:26em;}
+  .copyright{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.75rem;color:var(--muted);padding-top:1.2rem;}
+
+  /* ===== toast & modal ===== */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;font-family:"Helvetica Neue",sans-serif;font-size:.82rem;
+    padding:.6rem 1.1rem;border-radius:999px;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(20,20,22,.62);display:none;place-items:center;z-index:180;padding:1.2rem;
+  }
+  .modal.open{display:grid;}
+  .modal .sheet{
+    background:var(--paper);border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.7);max-height:86vh;overflow:auto;
+  }
+  .modal h3{font-size:1.15rem;margin-bottom:.6rem;}
+  .modal p{font-size:.87rem;color:var(--ink-2);margin-bottom:.8rem;}
+  .modal .field-row{margin-bottom:.7rem;}
+  .modal label{display:block;font-family:"Helvetica Neue",sans-serif;font-size:.76rem;color:var(--muted);margin-bottom:.25rem;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;font-family:inherit;
+    font-size:.86rem;background:#fff;outline:none;
+  }
+  .modal input:focus,.modal textarea:focus{border-color:var(--ink);}
+  .modal .close{float:right;font-size:1.2rem;line-height:1;color:var(--muted);}
+  .modal .close:hover{color:var(--accent);}
+
+  .totop{
+    position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;
+    background:var(--ink);color:#fff;display:grid;place-items:center;font-size:1rem;z-index:120;
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{background:var(--accent);}
+
+  .search-feedback{
+    font-family:"Helvetica Neue","PingFang SC",sans-serif;font-size:.8rem;color:var(--accent-dark);
+    margin-top:.5rem;min-height:1.2em;
+  }
+
+  /* ===== responsive ===== */
+  @media(max-width:980px){
+    .hero-grid,.vid-grid,.analysis,.contact-strip{grid-template-columns:minmax(0,1fr);}
+    .topics,.reviews,.news{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-art .stamp{left:12px;}
+  }
+  @media(max-width:720px){
+    nav.main{display:none;}
+    nav.main.open{
+      display:flex;position:absolute;top:100%;left:0;right:0;background:var(--paper);
+      flex-direction:column;padding:.8rem 5vw 1rem;border-bottom:1px solid var(--line);gap:.2rem;
+    }
+    .search-box{margin-left:auto;}
+    .search-box input{width:96px;}
+    .burger{display:block;}
+    .bar{position:relative;flex-wrap:wrap;}
+    .authors,.faq-grid{grid-template-columns:minmax(0,1fr);}
+    .topics,.reviews,.news{grid-template-columns:minmax(0,1fr);}
+    .foot-grid{grid-template-columns:1fr;}
+    .stats{gap:1.2rem;}
+    section.block{padding:2.4rem 0;}
+    .contact-strip{padding:1.4rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span>官方发布：纪录片《加德满都的夜与灯》第三集已上线，记录尼泊尔妓院街区的日常作息与互助网络。</span>
+      <a href="#videos">立即观看</a>
+      <span aria-hidden="true">·</span>
+      <span>新专题「边境线上的女性」开放投稿，报名截止 12 月 20 日。</span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap bar">
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <b>夜灯纪实</b>
+          <small>NIGHTLAMP DOCS</small>
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav class="main" id="nav">
+        <a href="#videos">视频</a>
+        <a href="#analysis">深度解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">投稿</a>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索纪录片 / 专题" aria-label="站内搜索">
+        <button id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">SOCIAL DOCUMENTARY · 官方网站</span>
+          <h1>尼泊尔妓院<em>的真实纪录</em></h1>
+          <p class="lede">夜灯纪实是一家专注社会纪录影像的原创视频品牌，我们把镜头长期留在加德满都的街巷与院落之中，用影像记录尼泊尔妓院从业女性的日常、劳动与挣扎，拒绝猎奇，只呈现可被验证的真实。</p>
+          <p class="intro-note">作为深耕社会纪录垂直领域的视频企业，本站为企业与创作者提供正版高清影像的下载与授权，并通过社区持续运营，让每一段被忽视的生活拥有被看见的机会。</p>
+          <div class="stats">
+            <div><b>12 年</b><span>持续拍摄</span></div>
+            <div><b>386 部</b><span>原创纪录片</span></div>
+            <div><b>74 万</b><span>社区用户</span></div>
+          </div>
+          <div class="cta">
+            <a class="btn btn-solid" href="#videos">观看正片</a>
+            <a class="btn btn-ghost" href="#contact">联系与投稿</a>
+            <a class="btn btn-ghost" href="#topics">浏览专题</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 600'%3E%3Crect width='480' height='600' fill='%231d1b1a'/%3E%3Ccircle cx='332' cy='150' r='66' fill='%23e8452c' opacity='.85'/%3E%3Cpath d='M0 470 L120 350 L210 430 L330 300 L480 440 L480 600 L0 600 Z' fill='%232b2926'/%3E%3Cpath d='M0 520 L90 440 L200 500 L300 400 L480 520 L480 600 L0 600 Z' fill='%233d3a35'/%3E%3Crect x='60' y='250' width='120' height='210' fill='%23252220' stroke='%23554f47' stroke-width='2'/%3E%3Crect x='84' y='286' width='30' height='34' fill='%23e8b64a' opacity='.8'/%3E%3Crect x='130' y='286' width='30' height='34' fill='%23e8b64a' opacity='.55'/%3E%3Crect x='84' y='342' width='30' height='34' fill='%23e8b64a' opacity='.35'/%3E%3Crect x='130' y='342' width='30' height='34' fill='%23e8b64a' opacity='.7'/%3E%3Cpath d='M300 210 L360 190 L420 210 L420 300 L300 300 Z' fill='%23322e2a'/%3E%3Ccircle cx='240' cy='120' r='3' fill='%23f4f2ee' opacity='.7'/%3E%3Ccircle cx='180' cy='80' r='2' fill='%23f4f2ee' opacity='.5'/%3E%3Ccircle cx='400' cy='70' r='2.5' fill='%23f4f2ee' opacity='.6'/%3E%3C/svg%3E" alt="加德满都夜晚街巷中亮着灯的房间与远处山影" width="480" height="600">
+          </div>
+          <div class="stamp">FILM 03 / NIGHT LAMP</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO: 一幅重点大图与文字列表 ===== -->
+  <section class="block" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Featured &amp; Library</div>
+          <h2>尼泊尔妓院<span>纪录影像</span></h2>
+        </div>
+        <p>一组重点推荐 + 视频文字索引，每一条均标注作者、播放与收藏数据，可点赞、收藏与分享。</p>
+      </div>
+
+      <div class="vid-grid">
+        <article class="feat">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23201e1c'/%3E%3Crect x='0' y='260' width='640' height='100' fill='%232c2926'/%3E%3Crect x='60' y='130' width='180' height='130' fill='%233a3630'/%3E%3Crect x='88' y='160' width='44' height='50' fill='%23e8b64a' opacity='.85'/%3E%3Crect x='150' y='160' width='44' height='50' fill='%23e8b64a' opacity='.5'/%3E%3Crect x='88' y='222' width='44' height='38' fill='%23967f4f'/%3E%3Crect x='340' y='90' width='240' height='170' fill='%232a2724'/%3E%3Crect x='368' y='120' width='52' height='60' fill='%23e8452c' opacity='.8'/%3E%3Crect x='436' y='120' width='52' height='60' fill='%23cfc7b8' opacity='.35'/%3E%3Crect x='504' y='120' width='52' height='60' fill='%23cfc7b8' opacity='.2'/%3E%3Cpath d='M0 300 Q160 250 320 290 T640 280' stroke='%23554f47' stroke-width='3' fill='none'/%3E%3Ccircle cx='560' cy='60' r='34' fill='%23e8452c' opacity='.85'/%3E%3C/svg%3E" alt="加德满都妓院街区窗灯亮起的临街房间外景" width="640" height="360">
+            <div class="play" aria-hidden="true"><i>▶</i></div>
+          </div>
+          <div class="body">
+            <div class="tags"><span>深度纪录</span><span>人物访谈</span><span>在地文化</span></div>
+            <h3>《加德满都的夜与灯》：一间屋子里的十四年</h3>
+            <p>摄制组跟随一位在尼泊尔妓院街区生活十四年的女性，记录她的作息、账本、邻里关系与对女儿未来的打算。镜头保持克制，不进入隐私空间，所有素材均经本人书面授权。</p>
+            <div class="meta">
+              <span>作者：苏眠</span><span>播放 128.4 万</span><span>点赞 <b id="likeCount1">9,812</b></span><span>收藏 3,204</span><span>时长 42:17</span>
+            </div>
+            <div class="acts">
+              <button class="act" data-like="1">♥ 点赞</button>
+              <button class="act" data-save="1">☆ 收藏</button>
+              <button class="act" data-share="1">⇪ 分享</button>
+              <button class="act" data-report="1">! 反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <div class="vitem">
+            <div class="vnum">01</div>
+            <div>
+              <h3>尼泊尔妓院街区的清晨：水桶、香料与送学的母亲</h3>
+              <p>从五点开始的日常，镜头跟随三位母亲完成打水、备料与送孩子上学的路径。</p>
+              <div class="meta"><span>作者：周野</span><span>播放 64.2 万</span><span>点赞 4,106</span><span>18:52</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="vnum">02</div>
+            <div>
+              <h3>一份非营利组织的回访记录：她们离开之后去哪了</h3>
+              <p>追踪十年间的转介与职业培训数据，呈现尼泊尔妓院从业者离开后的现实处境。</p>
+              <div class="meta"><span>作者：林照</span><span>播放 91.7 万</span><span>点赞 7,388</span><span>31:06</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="vnum">03</div>
+            <div>
+              <h3>手作与收入：一间小裁缝铺的三年账本</h3>
+              <p>从尼泊尔妓院街区起步的裁缝铺，如何用一台缝纫机撑起一家四口的开销。</p>
+              <div class="meta"><span>作者：程也</span><span>播放 43.9 万</span><span>点赞 2,915</span><span>22:40</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="vnum">04</div>
+            <div>
+              <h3>语言课现场：一间免费夜校里的二十七个学生</h3>
+              <p>志愿者如何在尼泊尔妓院周边开设识字班，以及学生们最想读懂的第一句话。</p>
+              <div class="meta"><span>作者：苏眠</span><span>播放 37.5 万</span><span>点赞 2,440</span><span>26:15</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="vnum">05</div>
+            <div>
+              <h3>镜头之外：我们如何处理拍摄伦理与授权</h3>
+              <p>制作组公开全部授权流程与素材审查标准，回应观众对尼泊尔妓院题材的疑问。</p>
+              <div class="meta"><span>作者：制作组</span><span>播放 28.1 万</span><span>点赞 3,102</span><span>14:33</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANALYSIS: 关键词解析 ===== -->
+  <section class="block" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">In-depth Analysis</div>
+          <h2>关于尼泊尔妓院<span>的深度解析</span></h2>
+        </div>
+        <p>我们把关键词还原为可以被讨论的社会议题：经济结构、迁移路径、法律处境与影像伦理。</p>
+      </div>
+
+      <div class="analysis">
+        <aside>
+          <div class="box">
+            <h3>本页关键词相关维度</h3>
+            <ul>
+              <li><span>地理范围</span><b>加德满都谷地</b></li>
+              <li><span>主要议题</span><b>劳动与迁移</b></li>
+              <li><span>影像形态</span><b>长片纪录</b></li>
+              <li><span>素材授权</span><b>书面同意</b></li>
+              <li><span>更新频率</span><b>双周更新</b></li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>观看提示</h3>
+            <ul>
+              <li><span>内容分级</span><b>16+</b></li>
+              <li><span>画面处理</span><b>去识别化</b></li>
+              <li><span>字幕语言</span><b>中 / 英 / 尼</b></li>
+              <li><span>授权方式</span><b>官方渠道</b></li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="prose">
+          <h3>一、把“尼泊尔妓院”放回它的经济语境</h3>
+          <p>在加德满都谷地的老城区，所谓“尼泊尔妓院”往往并不是一座独立建筑，而是若干临街房间、共用走廊与一套熟人网络的组合。它嵌在城市的日常肌理里：楼下是香料铺与修理摊，楼上是居所。很多从业女性来自尼泊尔西部与南部的乡村，因家庭债务、土地纠纷或婚姻破裂迁入城市。她们的收入并非想象中那样稳定，旺季与淡季之间的差距会直接改变一家人的伙食与孩子的学费。</p>
+          <p>我们在尼泊尔妓院街区做了持续十二年的田野拍摄，最常被问到的是“为什么不离开”。这个问题本身隐藏着一种误解：离开需要一笔搬迁费、一份可预期的收入以及一个愿意接收的社区。当这三者同时缺失时，留在原地反而是最理性的选择。影像能做的，是把这个选择的成本拍清楚。</p>
+
+          <h3>二、影像伦理：如何拍，比拍什么更重要</h3>
+          <p>关于尼泊尔妓院的影像极易滑向猎奇。制作组为此设定了三条硬性规则：不拍摄未经同意的面部特写；不进入明确的私人空间；不使用带有贬义的解说词。所有出现在镜头中的受访者，都在拍摄前看到素材回放，并有权要求删改。这一流程让拍摄周期被拉长了近三倍，但也让我们的正版高清素材具备了可被长期引用的价值。</p>
+          <p>另一个常被忽略的细节是报酬。在尼泊尔妓院题材的拍摄中，受访者往往需要为出镜付出时间与风险，因此我们按小时支付采访费用，并在成片上线后把部分授权收益返还给参与的家庭。这不是慈善，而是内容生产的基本契约。</p>
+
+          <h3>三、社区与创作者：让纪录不止于观看</h3>
+          <p>夜灯纪实官方网站把尼泊尔妓院相关素材整理为可检索的专题库，创作者可以按年份、街区、议题筛选，也可以上传自己的田野笔记。我们鼓励多元视角：有人拍母亲，有人拍夜校，有人拍一场婚礼。平台提供统一的授权模板与字幕工具，降低独立创作者进入社会纪录领域的门槛。社区里最受欢迎的一类内容，是“研究者的操作手册”，它把方法论写下来，让后来者少走弯路。</p>
+          <p>作为一个持续运营的企业内容生态，我们并不追求爆款。过去一年，尼泊尔妓院专题的总播放量约为 480 万，但真正让我们自豪的是有 37 位观众在评论区留下了自己的田野经验，并最终形成了两支新的拍摄小组。影响力的衡量方式可以很多，这是我们选择的那一种。</p>
+
+          <h3>四、法律、援助与真实可用的信息</h3>
+          <p>在尼泊尔，与性工作相关的法律条款长期存在争议，执法实践因地区而异。观众在观看尼泊尔妓院影像时，常希望得到“该怎么办”的答案。我们的做法是列出经过核实的中立信息：当地有哪些提供医疗与法律援助的机构、哪些培训项目对外开设、紧急情况可以联系谁。所有机构名录均标注最近核实日期，并接受观众纠错。真实比立场更有力量，这是我们对每一部纪录片的底线要求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOPICS ===== -->
+  <section class="block" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Series &amp; Programs</div>
+          <h2>专题企划<span>与长期项目</span></h2>
+        </div>
+        <p>以专题方式持续跟进尼泊尔妓院议题，每个企划标注更新状态与三条内容条目。</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="stat live">更新中</span>
+          <h3>边境线上的女性</h3>
+          <p>跨越尼泊尔与印度边境的迁移路径，记录女性在流动中的选择与被迫。</p>
+          <ul>
+            <li>001 一次跨越边境的夜行巴士</li>
+            <li>002 中转站里的临时住所</li>
+            <li>003 回乡之后：三个家庭的十年</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="stat">已完结</span>
+          <h3>一间夜校的二十七个学生</h3>
+          <p>完整记录加德满都一间免费夜校从开办到结业的全过程。</p>
+          <ul>
+            <li>001 第一堂课：写下自己的名字</li>
+            <li>002 教材、粉笔与停电的夜晚</li>
+            <li>003 结业日：她们想读的第一本书</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="stat soft">筹备中</span>
+          <h3>尼泊尔妓院口述史档案</h3>
+          <p>与研究者合作，建立可检索的口述史档案，开放给非商业研究与教学使用。</p>
+          <ul>
+            <li>001 录音设备的田野适配</li>
+            <li>002 受访者授权与匿名规则</li>
+            <li>003 档案检索界面的设计稿</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AUTHORS ===== -->
+  <section class="block" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Creators</div>
+          <h2>创作者<span>与纪录者名录</span></h2>
+        </div>
+        <p>双列简介呈现，每位创作者均有明确的擅长领域与代表作品。</p>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" style="background:#e8452c;">苏</div>
+          <div>
+            <h3>苏眠</h3>
+            <div class="field">人物访谈 · 长期跟拍</div>
+            <p>在尼泊尔妓院街区驻留拍摄七年，擅长用长镜头与低干预方式记录受访者的日常节奏。相信时间的长度本身就是一种信息，主张把解释权交还给镜头里的人。</p>
+            <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>21.4 万</b></span></div>
+            <button class="act more" data-author="苏眠">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#2f6b5e;">周</div>
+          <div>
+            <h3>周野</h3>
+            <div class="field">城市探索 · 声音采集</div>
+            <p>从声音切入城市，习惯在清晨四点半出门，收集街巷、市集与厨房的原始声场。为尼泊尔妓院专题提供了完整的同期声库与氛围音设计。</p>
+            <div class="nums"><span>作品 <b>52</b></span><span>粉丝 <b>13.8 万</b></span></div>
+            <button class="act more" data-author="周野">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#3a4a7a;">林</div>
+          <div>
+            <h3>林照</h3>
+            <div class="field">行业观察 · 数据叙事</div>
+            <p>记者出身，专注把复杂的社会数据转译成可观看的影像。负责本频道援助机构名录的核实工作，坚持每条信息都标注来源与更新日期。</p>
+            <div class="nums"><span>作品 <b>64</b></span><span>粉丝 <b>17.2 万</b></span></div>
+            <button class="act more" data-author="林照">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#8a5a2b;">程</div>
+          <div>
+            <h3>程也</h3>
+            <div class="field">手作记录 · 劳动影像</div>
+            <p>专注于手艺与劳动过程的影像记录，认为一双手的特写胜过千言。在尼泊尔妓院专题中拍摄了裁缝铺、香料摊与洗衣坊三条支线。</p>
+            <div class="nums"><span>作品 <b>41</b></span><span>粉丝 <b>9.6 万</b></span></div>
+            <button class="act more" data-author="程也">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS + RATING ===== -->
+  <section class="block" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Community Voice</div>
+          <h2>社区口碑<span>与观众短评</span></h2>
+        </div>
+        <p>来自观众与研究者的真实反馈，包含评分摘要与短评列表。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#e8452c;">研</div><div><b>田野笔记君</b><span>社会学研究者</span></div></div>
+          <p>把尼泊尔妓院拍成这样的人不多。没有配乐煽情，也没有旁白审判，只有时间和对话。作为教学素材，它比很多论文更直观。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#2f6b5e;">阿</div><div><b>阿岚在路上</b><span>普通观众</span></div></div>
+          <p>看之前有点犹豫，怕又是消费苦难。看完发现最打动我的是那间夜校，学生念自己名字的那一段，我反复看了三遍。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#3a4a7a;">剪</div><div><b>剪辑师老齐</b><span>从业十年</span></div></div>
+          <p>同期声做得非常干净，环境音层次分明。缺点是部分集数的字幕排版偏小，投屏看有点吃力，希望能出个字幕可调版本。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#8a5a2b;">N</div><div><b>Nima T.</b><span>加德满都本地观众</span></div></div>
+          <p>作为本地人，我觉得镜头里的街区是真实的，不是那种拍给外地人看的异国风情。谢谢你们没有把我们的邻居拍成符号。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#6a3f7a;">志</div><div><b>志愿者小志</b><span>公益机构成员</span></div></div>
+          <p>名录里的机构信息核对得很细，连开放时间都标了。我们机构去年被收录后接到过几次真实的咨询，这是影像之外的价值。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" style="background:#b8862b;">慢</div><div><b>慢慢看片</b><span>影迷</span></div></div>
+          <p>节奏确实慢，前十分钟几乎没有对白。但坚持看完之后会明白，那种慢是尊重。希望官方能多做几期创作手记。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Help Center</div>
+          <h2>常见问题<span>与观看说明</span></h2>
+        </div>
+        <p>关于尼泊尔妓院专题的授权、分级与投稿方式，点击问题展开。</p>
+      </div>
+      <div class="faq-grid">
+        <details>
+          <summary>观看尼泊尔妓院专题需要付费吗？</summary>
+          <p>线上观看免费。高清正版素材的下载与商业授权需通过官方渠道申请，教育与非商业研究用途可提交说明后免费获取。</p>
+        </details>
+        <details>
+          <summary>为什么画面中部分人物没有露脸？</summary>
+          <p>这是制作组与受访者共同约定的隐私保护方式。凡未取得书面同意的面部信息，一律做去识别化处理，任何版本都不会解除。</p>
+        </details>
+        <details>
+          <summary>内容适合未成年人观看吗？</summary>
+          <p>本专题分级为 16+。影像不包含暴露画面，但涉及迁移、债务与法律议题，建议在成年人陪伴下观看并讨论。</p>
+        </details>
+        <details>
+          <summary>如何引用片中的资料用于论文？</summary>
+          <p>请在引用页注明片名、集数、发布时间与官方渠道。批量引用或公开播放请提前十五个工作日提交申请，我们会在五个工作日内答复。</p>
+        </details>
+        <details>
+          <summary>我可以在自己的账号转载吗？</summary>
+          <p>欢迎转载官方发布的预告片并保留水印与出处。正片完整转载需取得授权，二创剪辑请先阅读创作规范，避免断章取义。</p>
+        </details>
+        <details>
+          <summary>如何向专题投稿自己的田野影像？</summary>
+          <p>通过页面底部的投稿入口提交作品简介与素材清单，编辑会在十个工作日内回复。涉及受访者权益的材料需附授权说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Enterprise News</div>
+          <h2>企业动态<span>与官方发布</span></h2>
+        </div>
+        <p>夜灯纪实的近期更新、合作与公开说明。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-11-26">2026.11.26</time>
+          <h3>《加德满都的夜与灯》第三集上线</h3>
+          <p>本集聚焦夜校与识字课，所有字幕新增尼泊尔语版本，方便本地观众与受访家庭观看。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>与两家本地援助机构达成信息合作</h3>
+          <p>双方将共同维护尼泊尔妓院专题中的援助名录，每季度核验一次，确保信息真实可用。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-05">2026.11.05</time>
+          <h3>创作规范 2.0 版本公开征求意见</h3>
+          <p>新版规范补充了受访者收益返还与素材二次使用的细则，欢迎社区成员在投稿入口留言。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="block" id="contact" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="contact-strip">
+        <div>
+          <h2>把你的田野影像交给更多人看见</h2>
+          <p>夜灯纪实官方网站长期开放投稿，欢迎关注尼泊尔妓院议题的创作者、研究者与公益机构参与。我们提供授权模板、字幕工具与分发支持，所有合作均以受访者权益为先。</p>
+        </div>
+        <div class="cta">
+          <button class="btn btn-solid" id="submitBtn">我要投稿</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <div class="logo">N</div>
+          <div><b>夜灯纪实</b><small>NIGHTLAMP DOCS</small></div>
+        </div>
+        <p>夜灯纪实官方网站 · 专注社会纪录影像的原创视频品牌，深耕尼泊尔妓院等社会议题十二年，持续运营，值得信赖。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">纪录影像</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#reviews">观众口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li>品牌故事</li>
+          <li>创作规范</li>
+          <li>素材授权</li>
+          <li>联系合作</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 夜灯纪实 · 版权所有 · 持续运营中</span>
+      <span>备案号：京 ICP 备 2026000000 号 · 网络视听内容官方发布平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-label="创作者简介">
+  <div class="sheet">
+    <button class="close" data-close="authorModal" aria-label="关闭">×</button>
+    <h3 id="authorModalTitle">创作者简介</h3>
+    <p id="authorModalBody"></p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-label="投稿">
+  <div class="sheet">
+    <button class="close" data-close="submitModal" aria-label="关闭">×</button>
+    <h3>投稿尼泊尔妓院专题</h3>
+    <p>请简述作品内容与素材来源，编辑将在十个工作日内回复。涉及受访者的材料需附授权说明。</p>
+    <div class="field-row"><label for="subName">称呼</label><input id="subName" type="text" placeholder="你的名字或团队名"></div>
+    <div class="field-row"><label for="subMail">联系方式</label><input id="subMail" type="email" placeholder="邮箱或常用社交账号"></div>
+    <div class="field-row"><label for="subText">作品简述</label><textarea id="subText" rows="3" placeholder="拍摄地点、时长、议题方向"></textarea></div>
+    <button class="btn btn-solid" id="subSend">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-label="反馈">
+  <div class="sheet">
+    <button class="close" data-close="reportModal" aria-label="关闭">×</button>
+    <h3>反馈与举报</h3>
+    <p>如发现画面、字幕或信息存在错误，请告诉我们，官方会在核实后更新。</p>
+    <div class="field-row"><label for="repText">问题描述</label><textarea id="repText" rows="3" placeholder="请描述具体位置与问题"></textarea></div>
+    <button class="btn btn-solid" id="repSend">提交反馈</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.createElement('div');
+  feedback.className = 'search-feedback';
+  searchInput.parentNode.parentNode.appendChild(feedback);
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      feedback.textContent = '请输入关键词后再搜索，例如：夜校、授权、访谈。';
+      return;
+    }
+    var hits = [];
+    if(q.indexOf('夜校') > -1 || q.indexOf('识字') > -1) hits.push('《一间夜校的二十七个学生》');
+    if(q.indexOf('授权') > -1 || q.indexOf('素材') > -1) hits.push('素材授权与创作规范');
+    if(q.indexOf('访谈') > -1 || q.indexOf('人物') > -1) hits.push('《加德满都的夜与灯》');
+    if(q.indexOf('援助') > -1 || q.indexOf('机构') > -1) hits.push('援助机构信息名录');
+    feedback.textContent = hits.length
+      ? '找到 ' + hits.length + ' 条相关内容：' + hits.join('、') + '。'
+      : '暂未找到「' + q + '」的直接条目，已记录该关键词，编辑会评估是否新增专题。';
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  /* 点赞 / 收藏 / 分享 / 反馈 */
+  var likeCount = document.getElementById('likeCount1');
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('button');
+    if(!t) return;
+
+    if(t.hasAttribute('data-like')){
+      var n = likeCount.textContent.replace(/,/g,'');
+      var liked = t.classList.toggle('liked');
+      n = liked ? (Number(n) + 1) : (Number(n) - 1);
+      likeCount.textContent = n.toLocaleString('en-US');
+      showToast(liked ? '已点赞，感谢支持原创纪录影像' : '已取消点赞');
+    }
+    if(t.hasAttribute('data-save')){
+      var saved = t.classList.toggle('saved');
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    }
+    if(t.hasAttribute('data-share')){
+      showToast('分享链接已生成，可发送至微信、微博或 QQ');
+    }
+    if(t.hasAttribute('data-report')){
+      openModal('reportModal');
+    }
+    if(t.hasAttribute('data-author')){
+      var name = t.getAttribute('data-author');
+      var map = {
+        '苏眠': '苏眠，人物访谈与长期跟拍创作者，在尼泊尔妓院街区驻留七年。代表作品《加德满都的夜与灯》，主张低干预拍摄，把解释权交还给镜头里的人。',
+        '周野': '周野，城市探索与声音采集创作者，习惯清晨四点半出门收录街市声场。为尼泊尔妓院专题搭建了完整的同期声库与氛围音设计。',
+        '林照': '林照，记者出身，专注数据叙事与行业观察。负责本频道援助机构名录的核实，坚持每条信息标注来源与更新日期。',
+        '程也': '程也，手作记录与劳动影像创作者。在尼泊尔妓院专题中拍摄裁缝铺、香料摊与洗衣坊三条支线，关注一双手的具体动作。'
+      };
+      document.getElementById('authorModalTitle').textContent = name + ' · 创作者简介';
+      document.getElementById('authorModalBody').textContent = map[name] || '暂无更多简介。';
+      openModal('authorModal');
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m.id); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  /* 投稿 */
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('subSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var mail = document.getElementById('subMail').value.trim();
+    var txt = document.getElementById('subText').value.trim();
+    if(!name || !mail || !txt){
+      showToast('请完整填写称呼、联系方式与作品简述');
+      return;
+    }
+    closeModal('submitModal');
+    showToast('投稿已提交，编辑将在十个工作日内回复');
+    document.getElementById('subName').value = '';
+    document.getElementById('subMail').value = '';
+    document.getElementById('subText').value = '';
+  });
+
+  /* 反馈 */
+  document.getElementById('repSend').addEventListener('click', function(){
+    var v = document.getElementById('repText').value.trim();
+    if(!v){ showToast('请填写问题描述'); return; }
+    closeModal('reportModal');
+    showToast('反馈已收到，官方核实后会更新页面');
+    document.getElementById('repText').value = '';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = '夜灯纪实 · 尼泊尔妓院纪录专题';
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动收藏本页'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+  </html>
